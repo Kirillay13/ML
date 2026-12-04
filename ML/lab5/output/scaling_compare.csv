@@ -1,0 +1,7 @@
+scaler,algorithm,ARI,NMI,accuracy
+без масштабирования,K-Means,0.3043,0.5942,0.4361
+без масштабирования,Agglomerative (ward),0.3154,0.6157,0.4472
+MinMaxScaler,K-Means,0.3207,0.6030,0.4500
+MinMaxScaler,Agglomerative (ward),0.3199,0.6155,0.4472
+StandardScaler,K-Means,0.2997,0.5867,0.4500
+StandardScaler,Agglomerative (ward),0.3145,0.6086,0.4389
